@@ -1,0 +1,23 @@
+{
+ "model": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF:Q4_K_M",
+ "S2": {
+  "istem_token": 91979,
+  "sure_sn": 0.4,
+  "dogru": "3/3",
+  "beklenen": [
+   [
+    "SABIT_A",
+    "200"
+   ],
+   [
+    "SABIT_B",
+    "100"
+   ],
+   [
+    "SABIT_C",
+    "5000"
+   ]
+  ],
+  "not": "Sabit adları yayın için anonimleştirildi (özel korpus); değerler ölçülen koşudaki gibidir."
+ }
+}

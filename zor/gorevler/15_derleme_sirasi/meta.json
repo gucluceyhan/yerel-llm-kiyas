@@ -1,0 +1,1 @@
+{"id": "15_derleme_sirasi", "baslik": "Bağımlılık çözümleme: paralel derleme aşamaları ve döngü raporu", "kategori": "graf_planlama", "zorluk": 1, "aciklama_tek_satir": "Hedeflerden erişilen düğümleri en erken aşamaya yerleştir; kanonik döngü raporu, eksik bağımlılık ve derin zincirler"}

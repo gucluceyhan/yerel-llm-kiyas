@@ -1,0 +1,22 @@
+{
+ "etiket": "qwen4_rco_iq3_xxs",
+ "guncellendi": "2026-12-15 20:32:41",
+ "alanlar": {
+  "param": {
+   "toplam_b": 35.9,
+   "ple_b": 20.5,
+   "aktif_b": 3.4,
+   "uzman": "8/256",
+   "dogal_baglam": 1048576,
+   "kaynak": "QUASAR-QAT/Qwen4-35B-A3B-GGUF:IQ3_S",
+   "devralindi": true
+  },
+  "log": {
+   "sunulan": "1024K",
+   "dogal": 1048576,
+   "uzman_mib": 12869,
+   "uzman_kip": "tamamı RAM'de",
+   "ple_ssd_mib": 39063
+  }
+ }
+}

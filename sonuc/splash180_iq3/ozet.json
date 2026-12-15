@@ -1,0 +1,8 @@
+{
+ "model": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+ "S1": {
+  "tek_tok_s": 74.9,
+  "dort_toplam_tok_s": 75.7,
+  "tek_token": 1500
+ }
+}

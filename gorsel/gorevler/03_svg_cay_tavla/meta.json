@@ -1,0 +1,12 @@
+{"id": "03_svg_cay_tavla", "baslik": "Çay bardağı ve buharı ile tavla tahtası", "tur": "svg",
+ "beklenen_ogeler": [
+  {"id": "masa", "aciklama": "ahşap masa"},
+  {"id": "tavla", "aciklama": "tavla tahtası grubu"},
+  {"class": "hane", "en_az": 24, "aciklama": "24 üçgen hane"},
+  {"class": "pul", "en_az": 10, "aciklama": "pullar"},
+  {"class": "zar", "en_az": 2, "aciklama": "zarlar"},
+  {"id": "cay-bardagi", "aciklama": "ince belli bardak"},
+  {"id": "cay", "aciklama": "bardaktaki çay"},
+  {"id": "tabak", "aciklama": "çay tabağı"},
+  {"id": "buhar", "aciklama": "buhar"}
+ ]}

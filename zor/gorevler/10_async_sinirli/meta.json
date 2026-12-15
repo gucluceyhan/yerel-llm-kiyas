@@ -1,0 +1,1 @@
+{"id": "10_async_sinirli", "baslik": "asyncio ile sınırlı paralellik, zaman aşımı ve iptal", "kategori": "asyncio", "zorluk": 3, "aciklama_tek_satir": "Tembel başlatılan işleri en fazla N paralel koştur; iş başına ve toplam zaman aşımı, dış iptalde temiz kapanış"}

@@ -1,0 +1,1 @@
+{"id": "07_mini_sorgu", "baslik": "SQL benzeri mini sorgu dili (üç değerli mantık)", "kategori": "ayristirici_yorumlayici", "zorluk": 2, "aciklama_tek_satir": "SELECT/WHERE/ORDER BY/LIMIT ayrıştır; NULL ile üç değerli mantık, IN/NOT IN tuzakları, çok anahtarlı kararlı sıralama"}

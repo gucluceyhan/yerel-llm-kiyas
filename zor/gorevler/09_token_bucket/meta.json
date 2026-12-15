@@ -1,0 +1,1 @@
+{"id": "09_token_bucket", "baslik": "Anahtar başına + global token-bucket hız sınırlayıcı", "kategori": "durumlu_sistem", "zorluk": 2, "aciklama_tek_satir": "İki katmanlı token bucket: atomik tüketim, geri giden saat, kayan nokta toleransı, bekleme süresi hesabı"}

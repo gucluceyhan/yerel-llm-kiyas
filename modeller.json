@@ -1,0 +1,349 @@
+{
+ "not": "Model kayit defteri (izleme.py). Elle duzenlenebilir; panel yalniz ekler, silmez.",
+ "modeller": [
+  {
+   "etiket": "flash_iq3xxs_180",
+   "ad": "Flash-Next IQ3_XXS",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.8.0",
+   "zor_serve_log": "zor/serve_flash_iq3xxs_180.log",
+   "bench": "splash180_iq3",
+   "prefill_log": "iq3_8000_v180.log",
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "flash_iq3xxs",
+   "ad": "Flash-Next IQ3_XXS",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.7.8",
+   "zor_serve_log": "zor/serve_iq3.log",
+   "bench": "flash_iq3xxs",
+   "prefill_log": "iq3_serve.log",
+   "hat": "flash_iq3xxs",
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "q2_0",
+   "ad": "Flash-Next Q2_0",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:Q2_0",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.7.8",
+   "zor_serve_log": "zor/serve_q2_0_arsiv.log",
+   "bench": "q2_0",
+   "prefill_log": "q2_0_serve.log",
+   "hat": "q2_0",
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "swift_iq3s",
+   "ad": "Swift Qwen4 IQ3_S",
+   "kimlik": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_S",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.8.0",
+   "zor_serve_log": "zor/serve_swift_iq3s.log",
+   "bench": "swift_iq3s",
+   "prefill_log": "swift_bench_serve.log",
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "qwen4_rco_iq3_s",
+   "ad": "Qwen4 GSQ-RCO IQ3_S",
+   "kimlik": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_S",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.8.0",
+   "zor_serve_log": "zor/serve_qwen4_rco_iq3_s.log",
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "qwen4_rco_iq3_xxs",
+   "ad": "Qwen4 GSQ-RCO IQ3_XXS",
+   "kimlik": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.8.0",
+   "zor_serve_log": "zor/serve_qwen4_rco_iq3_xxs.log",
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "qwen4_6bit",
+   "ad": "Qwen4 6-bit MLX",
+   "kimlik": "mlx-community/Qwen4-35B-A3B-6bit",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.7.8",
+   "zor_serve_log": "zor/serve_6bit.log",
+   "bench": "resmi_6bit",
+   "prefill_log": "6bit_bench_serve.log",
+   "hat": "resmi_6bit",
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "quasar_iq3s",
+   "ad": "QUASAR Qwen4 IQ3_S",
+   "kimlik": "QUASAR-QAT/Qwen4-35B-A3B-GGUF:IQ3_S",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_quasar_iq3s_serve.log",
+   "bench": "quasar_iq3s",
+   "prefill_log": "zincir_quasar_iq3s_serve.log",
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "fable5_q4km",
+   "ad": "Fable-5 Kod Qwen4 Q4_K_M",
+   "kimlik": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF:Q4_K_M (+Unsloth PLE)",
+   "aile": "Qwen4-35B-A3B",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_fable5_q4km_serve.log",
+   "bench": "fable5_q4km",
+   "prefill_log": "zincir_fable5_q4km_serve.log",
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ],
+   "kimlik_takma": [
+    "yerel/fable5-q4km",
+    "~/.cache/qwen-kiyas/yerel/fable5_q4km/Qwen4-35B-A3B-Fable-5-Q4_K_M-PLE.gguf"
+   ]
+  },
+  {
+   "etiket": "inkling2mini_q4km",
+   "ad": "Inkling-2-Mini Q4_K_M",
+   "kimlik": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+   "aile": "Inkling-2-Mini",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_inkling2mini_q4km_serve.log",
+   "bench": "inkling2mini_q4km",
+   "prefill_log": "zincir_inkling2mini_q4km_serve.log",
+   "hat": "inkling2mini_q4km",
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "minicpm5_q4km",
+   "ad": "MiniCPM5 15B-A2.5B Q4_K_M",
+   "kimlik": "openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M",
+   "aile": "MiniCPM5-15B-A2.5B",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_minicpm5_q4km_serve.log",
+   "bench": "minicpm5_q4km",
+   "prefill_log": "zincir_minicpm5_q4km_serve.log",
+   "hat": null,
+   "karne": true,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "heretic",
+   "ad": "Qwen4 Heretic Q4_K_M",
+   "kimlik": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF:Q4_K_M",
+   "aile": "Qwen4-35B-A3B",
+   "motor": null,
+   "zor_serve_log": null,
+   "bench": "heretic",
+   "prefill_log": null,
+   "hat": "heretic",
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "heretic_s2",
+   "ad": "Qwen4 Heretic Q4_K_M · S2 tekrarı",
+   "kimlik": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF:Q4_K_M",
+   "aile": "Qwen4-35B-A3B",
+   "motor": null,
+   "zor_serve_log": null,
+   "bench": "heretic_s2",
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "inkling2mini_q4km_b1024",
+   "ad": "Inkling-2-Mini Q4_K_M · none düşünce tavanı 1024",
+   "kimlik": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+   "aile": "Inkling-2-Mini",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_inkling2mini_q4km_b1024_serve.log",
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none"
+   ]
+  },
+  {
+   "etiket": "inkling2mini_q4km_b2048",
+   "ad": "Inkling-2-Mini Q4_K_M · none düşünce tavanı 2048",
+   "kimlik": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+   "aile": "Inkling-2-Mini",
+   "motor": "1.8.1",
+   "zor_serve_log": "zincir_inkling2mini_q4km_b2048_serve.log",
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none"
+   ]
+  },
+  {
+   "etiket": "splash178_iq3",
+   "ad": "Flash-Next IQ3_XXS · hız ölçümü (Splash 1.7.8)",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.7.8",
+   "zor_serve_log": null,
+   "bench": "splash178_iq3",
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "splash180_iq3_b",
+   "ad": "Flash-Next IQ3_XXS · hız ölçümü tekrarı (Splash 1.8.0)",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.8.0",
+   "zor_serve_log": null,
+   "bench": "splash180_iq3_b",
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "splash181_iq3",
+   "ad": "Flash-Next IQ3_XXS · bench (Splash 1.8.1)",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": "Qwen3.8-Flash-Next",
+   "motor": "1.8.1",
+   "zor_serve_log": null,
+   "bench": "splash181_iq3",
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "kaynak": "tohum",
+   "zor_efor": [
+    "none",
+    "high"
+   ]
+  },
+  {
+   "etiket": "splash182_iq3",
+   "ad": "Qwen3.8-Flash-Next-GSQ-RCO IQ3_XXS",
+   "kimlik": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "aile": null,
+   "motor": null,
+   "zor_serve_log": null,
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": false,
+   "zor_efor": [
+    "none",
+    "high"
+   ],
+   "kaynak": "otomatik",
+   "eklendi": "2026-12-15 21:18:11"
+  },
+  {
+   "etiket": "abl_sc117_iq3xxs",
+   "ad": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated IQ3_XXS",
+   "kimlik": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF:IQ3_XXS",
+   "aile": null,
+   "motor": "1.8.2",
+   "zor_serve_log": null,
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": true,
+   "zor_efor": [
+    "none",
+    "high"
+   ],
+   "kaynak": "otomatik",
+   "eklendi": "2026-12-16 00:44:50"
+  }
+ ]
+}

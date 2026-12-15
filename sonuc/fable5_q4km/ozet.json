@@ -1,0 +1,91 @@
+{
+ "model": "yerel/fable5-q4km",
+ "S1": {
+  "tek_tok_s": 145.2,
+  "dort_toplam_tok_s": 357.9,
+  "tek_token": 1500
+ },
+ "S2": {
+  "istem_token": 91979,
+  "sure_sn": 43.6,
+  "dogru": "3/3",
+  "beklenen": [
+   [
+    "SABIT_A",
+    "200"
+   ],
+   [
+    "SABIT_B",
+    "100"
+   ],
+   [
+    "SABIT_C",
+    "5000"
+   ]
+  ],
+  "not": "Sabit adları yayın için anonimleştirildi (özel korpus); değerler ölçülen koşudaki gibidir."
+ },
+ "S3": {
+  "istem_token": 255181,
+  "sure_sn": 103.7,
+  "dogru": true
+ },
+ "S6": {
+  "kopya_harfiyen": 3,
+  "cokus_olan": 0,
+  "cjk_olan": 0,
+  "ayrinti": [
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 232,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 270,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 261,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   }
+  ]
+ }
+}

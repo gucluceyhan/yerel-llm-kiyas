@@ -1,0 +1,69 @@
+{
+ "etiket": "quasar_iq3s",
+ "guncellendi": "2026-12-15 20:34:24",
+ "alanlar": {
+  "param": {
+   "toplam_b": 35.9,
+   "ple_b": 20.5,
+   "aktif_b": 3.4,
+   "uzman": "8/256",
+   "dogal_baglam": 1048576,
+   "kaynak": "QUASAR-QAT/Qwen4-35B-A3B-GGUF:IQ3_S",
+   "devralindi": false
+  },
+  "disk_gb": 28.1,
+  "log": {
+   "sunulan": "1024K",
+   "dogal": 1048576,
+   "uzman_mib": 14083,
+   "uzman_kip": "tamamı RAM'de",
+   "ple_ssd_mib": 10986
+  },
+  "uretim": {
+   "tek": 169.6,
+   "dort": 391.9,
+   "kaynak": "sonuc/quasar_iq3s/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 2358,
+   "token": 91979,
+   "kaynak": "zincir_quasar_iq3s_serve.log"
+  },
+  "guc": [
+   {
+    "kaynak": "zor test, 4 paralel",
+    "ort_w": 19.7,
+    "tok_kj": 14376.9,
+    "sure_dk": 4.4,
+    "ornek": 53,
+    "token": 75389,
+    "istek": 96,
+    "kapsama": 1,
+    "kismi": true,
+    "oran": 0.09,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 14:28:35",
+     "14:33:02"
+    ]
+   },
+   {
+    "kaynak": "görsel test",
+    "ort_w": 19.0,
+    "tok_kj": 13320.6,
+    "sure_dk": 22.4,
+    "ornek": 267,
+    "token": 339385,
+    "istek": 36,
+    "kapsama": 1.0,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 14:33:02",
+     "14:55:25"
+    ]
+   }
+  ]
+ }
+}

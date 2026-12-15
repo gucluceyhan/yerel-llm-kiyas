@@ -1,0 +1,32 @@
+{
+ "etiket": "q2_0",
+ "guncellendi": "2026-12-15 20:32:41",
+ "alanlar": {
+  "param": {
+   "toplam_b": 125.7,
+   "ple_b": 51.2,
+   "aktif_b": 6.7,
+   "uzman": "10/512",
+   "dogal_baglam": 262144,
+   "kaynak": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "devralindi": true
+  },
+  "log": {
+   "sunulan": "256K",
+   "dogal": 262144,
+   "uzman_mib": 32402,
+   "uzman_kip": "tamamı RAM'de",
+   "ple_ssd_mib": 27465
+  },
+  "uretim": {
+   "tek": 153.9,
+   "dort": 238.6,
+   "kaynak": "sonuc/q2_0/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 1074,
+   "token": 91968,
+   "kaynak": "q2_0_serve.log"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"id": "12_hata_kayan_pencere", "baslik": "Hata ayıklama: zaman tabanlı kayan pencere istatistikleri", "kategori": "hata_ayiklama", "zorluk": 2, "aciklama_tek_satir": "Belirtileri verilen hatalı monoton-kuyruk kayan pencere sınıfını O(1) amortize kalacak şekilde düzelt"}

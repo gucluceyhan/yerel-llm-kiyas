@@ -1,0 +1,1 @@
+{"id": "08_ttl_lru", "baslik": "TTL'li LRU önbellek", "kategori": "durumlu_sistem", "zorluk": 1, "aciklama_tek_satir": "Enjekte edilebilir saatle süreli + kapasiteli LRU önbellek; süresi dolanları önce atma ve amortize O(log n) işlemler"}

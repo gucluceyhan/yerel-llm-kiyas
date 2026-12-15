@@ -1,0 +1,67 @@
+{
+ "etiket": "inkling2mini_q4km",
+ "guncellendi": "2026-12-15 20:34:24",
+ "alanlar": {
+  "param": {
+   "toplam_b": 26.1,
+   "ple_b": 0.0,
+   "aktif_b": 2.7,
+   "uzman": "8/128",
+   "dogal_baglam": 1048576,
+   "kaynak": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+   "devralindi": false
+  },
+  "disk_gb": 16.6,
+  "log": {
+   "sunulan": "1,010,000",
+   "uzman_mib": 14702,
+   "uzman_kip": "tamamı RAM'de"
+  },
+  "uretim": {
+   "tek": 88.4,
+   "dort": 167.8,
+   "kaynak": "sonuc/inkling2mini_q4km/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 963,
+   "token": 110621,
+   "kaynak": "zincir_inkling2mini_q4km_serve.log"
+  },
+  "guc": [
+   {
+    "kaynak": "zor test, 4 paralel",
+    "ort_w": 16.6,
+    "tok_kj": 9450.7,
+    "sure_dk": 120.7,
+    "ornek": 1442,
+    "token": 1134857,
+    "istek": 96,
+    "kapsama": 1,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 16:02:44",
+     "18:03:24"
+    ]
+   },
+   {
+    "kaynak": "görsel test",
+    "ort_w": 15.6,
+    "tok_kj": 7902.7,
+    "sure_dk": 43.1,
+    "ornek": 514,
+    "token": 318527,
+    "istek": 36,
+    "kapsama": 1.0,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 18:03:24",
+     "18:46:28"
+    ]
+   }
+  ]
+ }
+}

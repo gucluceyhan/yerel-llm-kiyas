@@ -1,0 +1,33 @@
+{
+ "etiket": "flash_iq3xxs",
+ "guncellendi": "2026-12-15 20:32:41",
+ "alanlar": {
+  "param": {
+   "toplam_b": 125.7,
+   "ple_b": 51.2,
+   "aktif_b": 6.7,
+   "uzman": "10/512",
+   "dogal_baglam": 262144,
+   "kaynak": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS",
+   "devralindi": false
+  },
+  "disk_gb": 75.8,
+  "log": {
+   "sunulan": "256K",
+   "dogal": 262144,
+   "uzman_mib": 40987,
+   "uzman_kip": "SSD'den akış · RAM'deki yuva oranı %96",
+   "ple_ssd_mib": 27465
+  },
+  "uretim": {
+   "tek": 82.6,
+   "dort": 92.6,
+   "kaynak": "sonuc/flash_iq3xxs/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 920,
+   "token": 91968,
+   "kaynak": "iq3_serve.log"
+  }
+ }
+}

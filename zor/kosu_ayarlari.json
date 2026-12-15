@@ -1,0 +1,22 @@
+{
+ "not": "Kosu ayarlari (calisan koddan aynen; kosu sirasinda DEGISTIRILMEDI). Kaydeden: 2026-12-08 19:40",
+ "splash": "1.7.8 (brew incoai/tap)",
+ "serve": {
+  "q2_0": "splash serve --model ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:Q2_0 --port 8000 --offline",
+  "flash_iq3xxs": "splash serve --model ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF:IQ3_XXS --port 8001 --offline",
+  "qwen4_6bit": "splash serve --model mlx-community/Qwen4-35B-A3B-6bit --port 8001 --offline",
+  "strict_thinking": "KAPALI (varsayilan; --strict-thinking verilmedi) -> model dusunce icinde stop donebilir",
+  "thinking_end_text": "varsayilan (verilmedi)"
+ },
+ "istek": {
+  "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20},
+  "none": {"reasoning_effort": "none", "max_tokens": 8192},
+  "high": {"reasoning_effort": "high", "max_tokens": 32768, "thinking_token_budget": 20480},
+  "high_not": "18:31 oncesi 10 high kosusu butcesizdi (32K sinirina takildi) -> SILINDI, butceyle yeniden kosuldu",
+  "n_ornek": 3, "paralel": 4
+ },
+ "loglar": {
+  "Started_satirlari": "q2_0: serve_q2_0_arsiv.log (q2_0_8000.log'un tail -F arsivi; geri acilista ana dosya ezilir) · iq3: serve_iq3.log · 6bit: serve_6bit.log",
+  "istek_basina": "sonuc/<etiket>/<gorev>/<efor>_<i>/sonuc.json -> bitis (finish_reason), dusunce_token, tamamlama_token; yanit.md + dusunce.md"
+ }
+}

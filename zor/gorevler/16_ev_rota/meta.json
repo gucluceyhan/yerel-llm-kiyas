@@ -1,0 +1,1 @@
+{"id": "16_ev_rota", "baslik": "Elektrikli araç için şarj kısıtlı en kısa süre", "kategori": "graf_planlama", "zorluk": 3, "aciklama_tek_satir": "Batarya kapasiteli, kısmi şarj edilebilen istasyonlu yönlü grafikte en kısa toplam süre (durum uzayında Dijkstra)"}

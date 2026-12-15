@@ -1,0 +1,1 @@
+{"id": "05_cron_sonraki", "baslik": "Cron ifadesi ayrıştırıcı ve sonraki çalışma zamanları", "kategori": "ayristirici_zaman", "zorluk": 3, "aciklama_tek_satir": "5 alanlı cron (adlar, aralık/adım, gün-ayı/gün-haftası VEYA kuralı) ayrıştır ve sonraki N zamanı verimli bul"}

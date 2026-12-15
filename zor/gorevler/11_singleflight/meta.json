@@ -1,0 +1,1 @@
+{"id": "11_singleflight", "baslik": "asyncio 'tek uçuş' (istek birleştirme)", "kategori": "asyncio", "zorluk": 2, "aciklama_tek_satir": "Aynı anahtarlı eşzamanlı çağrıları tek işte birleştir; hata paylaşımı, bekleyen iptali, herkes iptal olunca işi durdurma"}

@@ -1,0 +1,1507 @@
+{
+ "model": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+ "etiket": "inkling2mini_q4km",
+ "sure_sn": 2584,
+ "ortalama_puan": {
+  "01_svg_galata_marti|high": 1.0,
+  "01_svg_galata_marti|none": 0.3333,
+  "02_svg_kapadokya_balon|high": 1.0,
+  "02_svg_kapadokya_balon|none": 0.3333,
+  "03_svg_cay_tavla|high": 1.0,
+  "03_svg_cay_tavla|none": 0.3333,
+  "04_html_giris_formu|high": 0.7877,
+  "04_html_giris_formu|none": 0.8612,
+  "05_html_fiyat_tablosu|high": 0.6274,
+  "05_html_fiyat_tablosu|none": 0.5844,
+  "06_html_pano_karti|high": 0.8379,
+  "06_html_pano_karti|none": 0.8333
+ },
+ "sonuclar": [
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 363.2,
+   "tamamlama_token": 22160,
+   "istem_token": 571,
+   "dusunce_token": 17906,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "deniz",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kule",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kulah",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "pencere",
+     "en_az": 4,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "id": "marti",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "simit",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 39.8,
+   "baskin_renk_sayisi": 28,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 259.7,
+   "tamamlama_token": 14212,
+   "istem_token": 571,
+   "dusunce_token": 9738,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "deniz",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kule",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kulah",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "pencere",
+     "en_az": 4,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "id": "marti",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "simit",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 41.04,
+   "baskin_renk_sayisi": 26,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 359.2,
+   "tamamlama_token": 15457,
+   "istem_token": 571,
+   "dusunce_token": 9935,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "deniz",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kule",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kulah",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "pencere",
+     "en_az": 4,
+     "sayi": 5,
+     "gorunur_sayi": 5,
+     "puan": 1.0
+    },
+    {
+     "id": "marti",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "simit",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 39.82,
+   "baskin_renk_sayisi": 28,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 113.7,
+   "tamamlama_token": 7229,
+   "istem_token": 569,
+   "dusunce_token": 3155,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "deniz",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kule",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "kulah",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "pencere",
+     "en_az": 4,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "id": "marti",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "simit",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 47.31,
+   "baskin_renk_sayisi": 26,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 139.5,
+   "tamamlama_token": 8192,
+   "istem_token": 569,
+   "dusunce_token": 6128,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "01_svg_galata_marti",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 144.3,
+   "tamamlama_token": 8192,
+   "istem_token": 569,
+   "dusunce_token": 4674,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 308.6,
+   "tamamlama_token": 17246,
+   "istem_token": 509,
+   "dusunce_token": 12403,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "gunes",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "vadi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "peri-bacasi",
+     "en_az": 3,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "class": "balon",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    },
+    {
+     "class": "sepet",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 40.03,
+   "baskin_renk_sayisi": 35,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 222.3,
+   "tamamlama_token": 15215,
+   "istem_token": 509,
+   "dusunce_token": 9294,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "gunes",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "vadi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "peri-bacasi",
+     "en_az": 3,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    },
+    {
+     "class": "balon",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    },
+    {
+     "class": "sepet",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 35.63,
+   "baskin_renk_sayisi": 25,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 222.3,
+   "tamamlama_token": 16698,
+   "istem_token": 509,
+   "dusunce_token": 11698,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "gunes",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "vadi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "peri-bacasi",
+     "en_az": 3,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "class": "balon",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    },
+    {
+     "class": "sepet",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 44.53,
+   "baskin_renk_sayisi": 37,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 78.1,
+   "tamamlama_token": 5288,
+   "istem_token": 507,
+   "dusunce_token": 2714,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "gokyuzu",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "gunes",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "vadi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "peri-bacasi",
+     "en_az": 3,
+     "sayi": 4,
+     "gorunur_sayi": 4,
+     "puan": 1.0
+    },
+    {
+     "class": "balon",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    },
+    {
+     "class": "sepet",
+     "en_az": 5,
+     "sayi": 6,
+     "gorunur_sayi": 6,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 42.57,
+   "baskin_renk_sayisi": 27,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 123.7,
+   "tamamlama_token": 8192,
+   "istem_token": 507,
+   "dusunce_token": 5619,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "02_svg_kapadokya_balon",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 116.4,
+   "tamamlama_token": 8192,
+   "istem_token": 507,
+   "dusunce_token": 4464,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 265.7,
+   "tamamlama_token": 15734,
+   "istem_token": 554,
+   "dusunce_token": 10325,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "masa",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tavla",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "hane",
+     "en_az": 24,
+     "sayi": 24,
+     "gorunur_sayi": 24,
+     "puan": 1.0
+    },
+    {
+     "class": "pul",
+     "en_az": 10,
+     "sayi": 14,
+     "gorunur_sayi": 14,
+     "puan": 1.0
+    },
+    {
+     "class": "zar",
+     "en_az": 2,
+     "sayi": 2,
+     "gorunur_sayi": 2,
+     "puan": 1.0
+    },
+    {
+     "id": "cay-bardagi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "cay",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tabak",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "buhar",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 59.15,
+   "baskin_renk_sayisi": 23,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 288.7,
+   "tamamlama_token": 19923,
+   "istem_token": 554,
+   "dusunce_token": 13514,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "masa",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tavla",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "hane",
+     "en_az": 24,
+     "sayi": 24,
+     "gorunur_sayi": 24,
+     "puan": 1.0
+    },
+    {
+     "class": "pul",
+     "en_az": 10,
+     "sayi": 14,
+     "gorunur_sayi": 14,
+     "puan": 1.0
+    },
+    {
+     "class": "zar",
+     "en_az": 2,
+     "sayi": 2,
+     "gorunur_sayi": 2,
+     "puan": 1.0
+    },
+    {
+     "id": "cay-bardagi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "cay",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tabak",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "buhar",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 48.63,
+   "baskin_renk_sayisi": 20,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 254.6,
+   "tamamlama_token": 16090,
+   "istem_token": 554,
+   "dusunce_token": 9853,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "masa",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tavla",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "hane",
+     "en_az": 24,
+     "sayi": 24,
+     "gorunur_sayi": 24,
+     "puan": 1.0
+    },
+    {
+     "class": "pul",
+     "en_az": 10,
+     "sayi": 19,
+     "gorunur_sayi": 19,
+     "puan": 1.0
+    },
+    {
+     "class": "zar",
+     "en_az": 2,
+     "sayi": 2,
+     "gorunur_sayi": 2,
+     "puan": 1.0
+    },
+    {
+     "id": "cay-bardagi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "cay",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tabak",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "buhar",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 53.43,
+   "baskin_renk_sayisi": 20,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 150.4,
+   "tamamlama_token": 8192,
+   "istem_token": 552,
+   "dusunce_token": 7192,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 118.8,
+   "tamamlama_token": 7669,
+   "istem_token": 552,
+   "dusunce_token": 3916,
+   "bitis": "stop",
+   "tur": "svg",
+   "xml_gecerli": true,
+   "xml_hata": null,
+   "viewbox": "0 0 800 600",
+   "viewbox_dogru": true,
+   "render_hata": null,
+   "ogeler": [
+    {
+     "id": "masa",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tavla",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "class": "hane",
+     "en_az": 24,
+     "sayi": 24,
+     "gorunur_sayi": 24,
+     "puan": 1.0
+    },
+    {
+     "class": "pul",
+     "en_az": 10,
+     "sayi": 12,
+     "gorunur_sayi": 12,
+     "puan": 1.0
+    },
+    {
+     "class": "zar",
+     "en_az": 2,
+     "sayi": 2,
+     "gorunur_sayi": 2,
+     "puan": 1.0
+    },
+    {
+     "id": "cay-bardagi",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "cay",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "tabak",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    },
+    {
+     "id": "buhar",
+     "var": true,
+     "gorunur": true,
+     "puan": 1.0
+    }
+   ],
+   "oge_orani": 1.0,
+   "gri_std": 51.32,
+   "baskin_renk_sayisi": 17,
+   "render_puani": 1.0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "xml": 1.0,
+    "viewbox": 1.0,
+    "oge": 1.0,
+    "render": 1.0
+   },
+   "puan": 1.0,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "03_svg_cay_tavla",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 129.9,
+   "tamamlama_token": 8192,
+   "istem_token": 552,
+   "dusunce_token": 4429,
+   "bitis": "length",
+   "tur": "svg",
+   "blok_yok": true,
+   "puan": 0.0,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 70.6,
+   "tamamlama_token": 4660,
+   "istem_token": 1010,
+   "dusunce_token": 2689,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.7288,
+    "kenar": 0.957,
+    "renk": 0.9311,
+    "renk_mae": 4.41
+   },
+   "ceza": 0.0,
+   "puan": 0.8605,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 106.4,
+   "tamamlama_token": 5888,
+   "istem_token": 1010,
+   "dusunce_token": 3683,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.5202,
+    "kenar": 0.935,
+    "renk": 0.9016,
+    "renk_mae": 6.3
+   },
+   "ceza": 0.0,
+   "puan": 0.7624,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 87.0,
+   "tamamlama_token": 5817,
+   "istem_token": 1010,
+   "dusunce_token": 3947,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.4649,
+    "kenar": 0.9222,
+    "renk": 0.9272,
+    "renk_mae": 4.66
+   },
+   "ceza": 0.0,
+   "puan": 0.7403,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 49.8,
+   "tamamlama_token": 3105,
+   "istem_token": 1008,
+   "dusunce_token": 1253,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.678,
+    "kenar": 0.942,
+    "renk": 0.9549,
+    "renk_mae": 2.89
+   },
+   "ceza": 0.0,
+   "puan": 0.839,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 30.4,
+   "tamamlama_token": 2237,
+   "istem_token": 1008,
+   "dusunce_token": 325,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.7221,
+    "kenar": 0.9463,
+    "renk": 0.9608,
+    "renk_mae": 2.51
+   },
+   "ceza": 0.0,
+   "puan": 0.8595,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "04_html_giris_formu",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 49.5,
+   "tamamlama_token": 2821,
+   "istem_token": 1008,
+   "dusunce_token": 803,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.7802,
+    "kenar": 0.9542,
+    "renk": 0.9573,
+    "renk_mae": 2.73
+   },
+   "ceza": 0.0,
+   "puan": 0.8852,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 121.6,
+   "tamamlama_token": 8358,
+   "istem_token": 1010,
+   "dusunce_token": 4704,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.4234,
+    "kenar": 0.6591,
+    "renk": 0.8697,
+    "renk_mae": 8.34
+   },
+   "ceza": 0.0,
+   "puan": 0.6069,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 136.1,
+   "tamamlama_token": 9077,
+   "istem_token": 1010,
+   "dusunce_token": 4986,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.2177,
+    "kenar": 0.5778,
+    "renk": 0.8285,
+    "renk_mae": 10.98
+   },
+   "ceza": 0.0,
+   "puan": 0.4839,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 137.4,
+   "tamamlama_token": 9213,
+   "istem_token": 1010,
+   "dusunce_token": 5437,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.6598,
+    "kenar": 0.8624,
+    "renk": 0.9122,
+    "renk_mae": 5.62
+   },
+   "ceza": 0.0,
+   "puan": 0.7913,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 72.8,
+   "tamamlama_token": 5260,
+   "istem_token": 1008,
+   "dusunce_token": 1459,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.2383,
+    "kenar": 0.6731,
+    "renk": 0.8505,
+    "renk_mae": 9.57
+   },
+   "ceza": 0.0,
+   "puan": 0.5347,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 55.3,
+   "tamamlama_token": 4062,
+   "istem_token": 1008,
+   "dusunce_token": 893,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.4043,
+    "kenar": 0.759,
+    "renk": 0.8677,
+    "renk_mae": 8.47
+   },
+   "ceza": 0.0,
+   "puan": 0.6389,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "05_html_fiyat_tablosu",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 65.2,
+   "tamamlama_token": 4731,
+   "istem_token": 1008,
+   "dusunce_token": 1040,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.2681,
+    "kenar": 0.7473,
+    "renk": 0.8675,
+    "renk_mae": 8.48
+   },
+   "ceza": 0.0,
+   "puan": 0.5797,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "high",
+   "i": 1,
+   "sure_sn": 113.3,
+   "tamamlama_token": 6982,
+   "istem_token": 1010,
+   "dusunce_token": 4918,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.6388,
+    "kenar": 0.9239,
+    "renk": 0.8901,
+    "renk_mae": 7.03
+   },
+   "ceza": 0.0,
+   "puan": 0.8031,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "high",
+   "i": 2,
+   "sure_sn": 92.2,
+   "tamamlama_token": 6272,
+   "istem_token": 1010,
+   "dusunce_token": 3973,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.7923,
+    "kenar": 0.9524,
+    "renk": 0.8768,
+    "renk_mae": 7.88
+   },
+   "ceza": 0.0,
+   "puan": 0.8732,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "high",
+   "i": 3,
+   "sure_sn": 69.3,
+   "tamamlama_token": 5728,
+   "istem_token": 1010,
+   "dusunce_token": 3232,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.6967,
+    "kenar": 0.9424,
+    "renk": 0.9084,
+    "renk_mae": 5.86
+   },
+   "ceza": 0.0,
+   "puan": 0.8373,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "none",
+   "i": 1,
+   "sure_sn": 49.6,
+   "tamamlama_token": 3340,
+   "istem_token": 1008,
+   "dusunce_token": 989,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.6596,
+    "kenar": 0.9267,
+    "renk": 0.876,
+    "renk_mae": 7.94
+   },
+   "ceza": 0.0,
+   "puan": 0.8097,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "none",
+   "i": 2,
+   "sure_sn": 63.2,
+   "tamamlama_token": 4215,
+   "istem_token": 1008,
+   "dusunce_token": 1916,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.7411,
+    "kenar": 0.9552,
+    "renk": 0.9032,
+    "renk_mae": 6.19
+   },
+   "ceza": 0.0,
+   "puan": 0.8592,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  },
+  {
+   "gorev": "06_html_pano_karti",
+   "efor": "none",
+   "i": 3,
+   "sure_sn": 67.1,
+   "tamamlama_token": 4688,
+   "istem_token": 1008,
+   "dusunce_token": 2365,
+   "bitis": "stop",
+   "tur": "html",
+   "render_hata": null,
+   "konsol_hata_sayisi": 0,
+   "konsol_hatalari": [],
+   "engellenen_istekler": [],
+   "bilesenler": {
+    "ssim": 0.6972,
+    "kenar": 0.9353,
+    "renk": 0.8896,
+    "renk_mae": 7.06
+   },
+   "ceza": 0.0,
+   "puan": 0.8309,
+   "blok_yok": false,
+   "yeniden_puanlandi": true
+  }
+ ]
+}

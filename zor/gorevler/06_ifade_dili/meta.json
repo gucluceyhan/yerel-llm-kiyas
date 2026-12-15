@@ -1,0 +1,1 @@
+{"id": "06_ifade_dili", "baslik": "Küçük ifade dili yorumlayıcısı", "kategori": "ayristirici_yorumlayici", "zorluk": 3, "aciklama_tek_satir": "Öncelik/birleşme kuralları, tembel değerlendirme, zincirli karşılaştırma ve tür hatalarıyla eval kullanmadan ifade yorumlama"}

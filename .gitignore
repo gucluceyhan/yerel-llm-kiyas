@@ -1,0 +1,34 @@
+# Günlükler ve Python önbelleği
+*.log
+*.out
+__pycache__/
+*.pyc
+.yedek-*
+*.yedek-*
+
+# Ham koşu çıktıları: yalnız ozet.json depoya girer
+sonuc/*/*
+!sonuc/*/ozet.json
+zor/sonuc/*/*
+!zor/sonuc/*/ozet.json
+gorsel/sonuc/*/*
+!gorsel/sonuc/*/ozet.json
+gorsel/izgara/
+
+# Ret ölçümünün ham cevapları (sansürsüz modeller açık içerik üretebilir) — yalnız sansur/ozet_*.json girer
+sansur/sonuc_*.json
+
+# Yerel çalışma dizinleri (gerçek iş hattı, sanal ortamlar, indirilen modeller)
+hat_gorevler/
+kayit/
+wt/
+yuva/
+yerel/
+guc/
+rapor-venv/
+.venv/
+venv/
+
+# Gizli bilgiler
+.env
+.env.*

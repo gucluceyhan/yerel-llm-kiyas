@@ -1,0 +1,10 @@
+{"id": "01_svg_galata_marti", "baslik": "Galata Kulesi önünde simit taşıyan martı", "tur": "svg",
+ "beklenen_ogeler": [
+  {"id": "gokyuzu", "aciklama": "gökyüzü arka planı"},
+  {"id": "deniz", "aciklama": "Haliç suyu"},
+  {"id": "kule", "aciklama": "kule gövdesi grubu"},
+  {"id": "kulah", "aciklama": "konik külah"},
+  {"class": "pencere", "en_az": 4, "aciklama": "kule pencereleri"},
+  {"id": "marti", "aciklama": "martı grubu"},
+  {"id": "simit", "aciklama": "gagadaki simit"}
+ ]}

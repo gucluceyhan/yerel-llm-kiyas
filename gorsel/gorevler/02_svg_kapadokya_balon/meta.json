@@ -1,0 +1,9 @@
+{"id": "02_svg_kapadokya_balon", "baslik": "Kapadokya üzerinde sıcak hava balonları ve gün doğumu", "tur": "svg",
+ "beklenen_ogeler": [
+  {"id": "gokyuzu", "aciklama": "gün doğumu gökyüzü"},
+  {"id": "gunes", "aciklama": "doğan güneş"},
+  {"id": "vadi", "aciklama": "kayalık vadi"},
+  {"class": "peri-bacasi", "en_az": 3, "aciklama": "peri bacaları"},
+  {"class": "balon", "en_az": 5, "aciklama": "balonlar"},
+  {"class": "sepet", "en_az": 5, "aciklama": "balon sepetleri"}
+ ]}

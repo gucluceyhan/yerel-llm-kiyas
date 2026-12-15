@@ -1,0 +1,91 @@
+{
+ "model": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF:IQ3_XXS",
+ "S1": {
+  "tek_tok_s": 89.2,
+  "dort_toplam_tok_s": 92.1,
+  "tek_token": 1500
+ },
+ "S2": {
+  "istem_token": 91968,
+  "sure_sn": 92.4,
+  "dogru": "3/3",
+  "beklenen": [
+   [
+    "SABIT_A",
+    "200"
+   ],
+   [
+    "SABIT_B",
+    "100"
+   ],
+   [
+    "SABIT_C",
+    "5000"
+   ]
+  ],
+  "not": "Sabit adları yayın için anonimleştirildi (özel korpus); değerler ölçülen koşudaki gibidir."
+ },
+ "S3": {
+  "istem_token": 255170,
+  "sure_sn": 308.5,
+  "dogru": true
+ },
+ "S6": {
+  "kopya_harfiyen": 3,
+  "cokus_olan": 0,
+  "cjk_olan": 0,
+  "ayrinti": [
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 280,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 308,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 244,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   }
+  ]
+ }
+}

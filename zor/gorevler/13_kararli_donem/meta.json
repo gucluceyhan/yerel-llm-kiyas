@@ -1,0 +1,1 @@
+{"id": "13_kararli_donem", "baslik": "Kararlı dönemler: max-min ≤ k alt dizileri", "kategori": "algoritma_performans", "zorluk": 2, "aciklama_tek_satir": "Değer aralığı k'yı aşmayan ardışık dönemleri say, en uzununu bul; n=300 000 için O(n) gerekir"}

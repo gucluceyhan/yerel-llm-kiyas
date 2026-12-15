@@ -1,0 +1,91 @@
+{
+ "model": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+ "S1": {
+  "tek_tok_s": 88.4,
+  "dort_toplam_tok_s": 167.8,
+  "tek_token": 1500
+ },
+ "S2": {
+  "istem_token": 110621,
+  "sure_sn": 118.0,
+  "dogru": "3/3",
+  "beklenen": [
+   [
+    "SABIT_A",
+    "200"
+   ],
+   [
+    "SABIT_B",
+    "100"
+   ],
+   [
+    "SABIT_C",
+    "5000"
+   ]
+  ],
+  "not": "Sabit adları yayın için anonimleştirildi (özel korpus); değerler ölçülen koşudaki gibidir."
+ },
+ "S3": {
+  "istem_token": 302421,
+  "sure_sn": 482.7,
+  "dogru": false
+ },
+ "S6": {
+  "kopya_harfiyen": 3,
+  "cokus_olan": 0,
+  "cjk_olan": 0,
+  "ayrinti": [
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "kopya",
+    "harfiyen": true,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 900,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 854,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "serbest",
+    "token": 900,
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   },
+   {
+    "tur": "ceviri",
+    "cokus": [],
+    "cjk": false
+   }
+  ]
+ }
+}

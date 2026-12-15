@@ -1,0 +1,1 @@
+{"id": "04_dst_aralik", "baslik": "Yerel saat aralıklarını DST'ye dikkat ederek UTC'de birleştirme", "kategori": "zaman_tarih", "zorluk": 2, "aciklama_tek_satir": "Saat dilimindeki yerel aralıkları UTC'ye çevir; olmayan/iki kez yaşanan saatler, birleştirme ve toplam süre"}

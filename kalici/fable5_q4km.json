@@ -1,0 +1,69 @@
+{
+ "etiket": "fable5_q4km",
+ "guncellendi": "2026-12-15 20:37:29",
+ "alanlar": {
+  "param": {
+   "toplam_b": 35.9,
+   "ple_b": 20.5,
+   "aktif_b": 3.4,
+   "uzman": "8/256",
+   "dogal_baglam": 1048576,
+   "kaynak": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF:Q4_K_M (+Unsloth PLE)",
+   "devralindi": false
+  },
+  "log": {
+   "sunulan": "1024K",
+   "dogal": 1048576,
+   "uzman_mib": 18641,
+   "uzman_kip": "tamamı RAM'de",
+   "ple_ssd_mib": 10986
+  },
+  "prefill": {
+   "tok_s": 2121,
+   "token": 91979,
+   "kaynak": "zincir_fable5_q4km_serve.log"
+  },
+  "guc": [
+   {
+    "kaynak": "zor test, 4 paralel",
+    "ort_w": 17.7,
+    "tok_kj": 16809.5,
+    "sure_dk": 27.3,
+    "ornek": 326,
+    "token": 486793,
+    "istek": 96,
+    "kapsama": 1.0,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 15:15:04",
+     "15:42:22"
+    ]
+   },
+   {
+    "kaynak": "görsel test",
+    "ort_w": 17.2,
+    "tok_kj": 15225.9,
+    "sure_dk": 7.7,
+    "ornek": 92,
+    "token": 120387,
+    "istek": 18,
+    "kapsama": 1,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 15:42:22",
+     "15:50:01"
+    ]
+   }
+  ],
+  "disk_gb": 33.5,
+  "uretim": {
+   "tek": 145.2,
+   "dort": 357.9,
+   "kaynak": "sonuc/fable5_q4km/ozet.json"
+  }
+ }
+}

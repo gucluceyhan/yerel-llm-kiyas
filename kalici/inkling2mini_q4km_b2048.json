@@ -1,0 +1,25 @@
+{
+ "etiket": "inkling2mini_q4km_b2048",
+ "guncellendi": "2026-12-15 20:34:35",
+ "alanlar": {
+  "guc": [
+   {
+    "kaynak": "zor test, 4 paralel",
+    "ort_w": 19.0,
+    "tok_kj": 9042.1,
+    "sure_dk": 16.8,
+    "ornek": 201,
+    "token": 173111,
+    "istek": 48,
+    "kapsama": 1,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "15.12 19:13:54",
+     "19:30:42"
+    ]
+   }
+  ]
+ }
+}

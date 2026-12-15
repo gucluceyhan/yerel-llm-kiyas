@@ -1,0 +1,32 @@
+{
+ "etiket": "qwen4_6bit",
+ "guncellendi": "2026-12-15 20:32:41",
+ "alanlar": {
+  "param": {
+   "toplam_b": 35.9,
+   "ple_b": 20.5,
+   "aktif_b": 3.4,
+   "uzman": "8/256",
+   "dogal_baglam": 1048576,
+   "kaynak": "QUASAR-QAT/Qwen4-35B-A3B-GGUF:IQ3_S",
+   "devralindi": true
+  },
+  "log": {
+   "sunulan": "1024K",
+   "dogal": 1048576,
+   "uzman_mib": 24961,
+   "uzman_kip": "tamamı RAM'de",
+   "ple_ssd_mib": 15869
+  },
+  "uretim": {
+   "tek": 133.5,
+   "dort": 278.9,
+   "kaynak": "sonuc/resmi_6bit/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 2017,
+   "token": 91979,
+   "kaynak": "6bit_bench_serve.log"
+  }
+ }
+}

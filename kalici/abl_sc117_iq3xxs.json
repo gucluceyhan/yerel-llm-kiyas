@@ -1,0 +1,25 @@
+{
+ "etiket": "abl_sc117_iq3xxs",
+ "guncellendi": "2026-12-16 01:28:32",
+ "alanlar": {
+  "guc": [
+   {
+    "kaynak": "zor test, 4 paralel",
+    "ort_w": 20.2,
+    "tok_kj": 1579.2,
+    "sure_dk": 13.6,
+    "ornek": 163,
+    "token": 25990,
+    "istek": 14,
+    "kapsama": 1,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "serve logu",
+    "pencere": [
+     "16.12 01:14:48",
+     "01:28:23"
+    ]
+   }
+  ]
+ }
+}
