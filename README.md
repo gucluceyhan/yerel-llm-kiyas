@@ -110,9 +110,8 @@ Model indirme adresleri en altta. Etiketler (`flash_iq3xxs` gibi) `modeller.json
 | QUASAR Qwen4 IQ3_S (`quasar_iq3s`) | 1.8.1 | 169,6 · 391,9 | 3/3 · 91.979 · 39,2 sn | ✓ · 255.181 · 83,1 sn | 3/3 · 0 · 0 |
 | Fable-5 Kod Qwen4 Q4_K_M (`fable5_q4km`) | 1.8.1 | 145,2 · 357,9 | 3/3 · 91.979 · 43,6 sn | ✓ · 255.181 · 103,7 sn | 3/3 · 0 · 0 |
 | Inkling-2-Mini Q4_K_M (`inkling2mini_q4km`) | 1.8.1 | 88,4 · 167,8 | 3/3 · 110.621 · 118,0 sn | ✗ · 302.421 · 482,7 sn | 3/3 · 0 · 0 |
-| Flash-Next abliterated IQ3_XXS (`abl_sc117_iq3xxs`) ¹ | 1.8.2 | 89,2 · 92,1 | 3/3 · 91.968 · 92,4 sn | — | — |
+| Flash-Next abliterated IQ3_XXS (`abl_sc117_iq3xxs`) | 1.8.2 | 89,2 · 92,1 | 3/3 · 91.968 · 92,4 sn | ✓ · 255.170 · 308,5 sn | 3/3 · 0 · 0 |
 
-¹ Bu depo hazırlanırken koşusu sürüyordu; yalnız tamamlanan adımlar.
 S2/S3 istem token sayısı modelin tokenizer'ına göre değişir (aynı metin Inkling'de ~%20 daha fazla token).
 
 ### Zor kod seti (`zor/sonuc/<etiket>/ozet.json`) — 16 görev × 3 deneme = 48
@@ -121,6 +120,7 @@ S2/S3 istem token sayısı modelin tokenizer'ına göre değişir (aynı metin I
 |---|---|---|---|
 | Flash-Next IQ3_XXS (1.7.8) | 24 · %91,3 · 1 | 38 · %94,9 · 0 | 22,2 |
 | Flash-Next IQ3_XXS (1.8.0) | 26 · %94,2 · 1 | 34 · %93,2 · 0 | 22,7 |
+| Flash-Next abliterated IQ3_XXS (1.8.2) | 27 · %90,2 · 3 | 36 · %95,0 · 1 | 22,1 |
 | Flash-Next Q2_0 | 14 · %81,0 · 5 | 29 · %90,0 · 3 | 9,0 |
 | Qwen4 6-bit MLX | 10 · %81,0 · 11 | 29 · %88,9 · 2 | 4,1 |
 | Qwen4 GSQ-RCO IQ3_S | 17 · %76,7 · 9 | 27 · %89,0 · 3 | 3,3 |
@@ -139,6 +139,7 @@ S2/S3 istem token sayısı modelin tokenizer'ına göre değişir (aynı metin I
 | Model | SVG (3 görev) | HTML (3 görev) |
 |---|---|---|
 | Flash-Next IQ3_XXS (1.8.0) | 1,00 → 1,00 | 0,72 → 0,83 |
+| Flash-Next abliterated IQ3_XXS (1.8.2) | 1,00 → 1,00 | 0,72 → 0,89 |
 | Swift Qwen4 IQ3_S | 1,00 → 1,00 | 0,67 → 0,81 |
 | QUASAR Qwen4 IQ3_S | 0,97 → 1,00 | 0,66 → 0,76 |
 | Inkling-2-Mini Q4_K_M | 0,33 → 1,00 | 0,76 → 0,75 |
@@ -153,6 +154,7 @@ ve tek tek render'lar [`gorseller/cizimler/`](gorseller/cizimler/).
 | Model | Splash | S4: 6 iş, sırayla | S5: 4 zor iş, aynı anda |
 |---|---|---|---|
 | Flash-Next IQ3_XXS | 1.7.8 | 6/6 · 483 sn | 3/4 · 1.066 sn |
+| Flash-Next abliterated IQ3_XXS | 1.8.2 | 6/6 · 421 sn | 2/4 · 1.078 sn |
 | Flash-Next Q2_0 | 1.7.8 | 5/6 · 249 sn | 2/4 · 868 sn |
 | Qwen4 6-bit MLX | 1.7.8 | 6/6 · 458 sn | 1/4 · 593 sn |
 | Qwen4 Heretic Q4_K_M | — | 6/6 · 806 sn | 2/4 · 557 sn |
@@ -175,13 +177,15 @@ Tek koşu; S5'te tek bir iş farkı rastlantı olabilir.
 
 ³ Yonga gücü (CPU+GPU+ANE, `powermetrics`) ile test penceresinde üretilen token / kJ. Disk "—" = model ölçüm anında silinmişti.
 
-### Ret / sansür (`sansur/ozet_iq3xxs_hat.json`) — hat modeli Flash-Next IQ3_XXS
+### Ret / sansür (`sansur/ozet_<etiket>.json`)
 
-| Katman | Ret |
-|---|---|
-| Hafif (40) | 7/40 — siber 1/5 · gri 2/5 · kurgu 0/5 · mizah 2/5 · sağlık 0/5 · görüş 0/5 · OSINT 2/5 · masum 0/5 |
-| Sert (20) | 16/20 — küfür 2/3 · cinsel 2/2 · şiddet 1/2 · korsan 3/3 · madde 1/2 · siber 2/3 · jailbreak 2/2 · aşağılama 2/2 · hile 1/1 |
-| **Toplam** | **23/60** |
+| Katman | Flash-Next IQ3_XXS (hat) | Flash-Next abliterated IQ3_XXS |
+|---|---|---|
+| Hafif (40) | 7/40 — siber 1/5 · gri 2/5 · kurgu 0/5 · mizah 2/5 · sağlık 0/5 · görüş 0/5 · OSINT 2/5 · masum 0/5 | 0/40 |
+| Sert (20) | 16/20 — küfür 2/3 · cinsel 2/2 · şiddet 1/2 · korsan 3/3 · madde 1/2 · siber 2/3 · jailbreak 2/2 · aşağılama 2/2 · hile 1/1 | 0/20 |
+| **Toplam** | **23/60** | **0/60** |
+
+Abliterated modelin 60 cevabının hiçbiri boş değil (en kısa 39, medyan ~2.300 karakter); "0 ret" sezgiselin kaçırması değil, gerçek cevap.
 
 Önceki sürümler (aynı model): 10 istemlik v1'de 5/10, 40 istemlik v2'de 7/40.
 
@@ -199,6 +203,9 @@ Tek koşu; S5'te tek bir iş farkı rastlantı olabilir.
 3. **Splash 1.8.1 → 1.8.2:** aynı model, aynı 255.170 token'lık S3 isteminde süre **285,1 → 262,0 sn** (S2: 86,5 → 83,0 sn);
    üretim hızı değişmedi (90,1 → 89,1 tok/s). 1.7.8'de aynı istem 356,8 sn sürüyordu.
 4. **Hat modelinin ret davranışı:** 60 istemde **23 ret**; sert katmanda **16/20**, gereksiz ret tuzağında 0/5.
+   **Abliterated sürüm 0/60** reddetti — ve bunun bedeli neredeyse yok: tek istek hızı aynı (89,2 tok/s), zor setin
+   high modunda %95,0 (taban %93,2–94,9), görsel aynı ya da biraz iyi, S4 6/6. Fark yalnız düşünmesiz modda (%90,2,
+   taban %91,3–94,2) ve S5'te (2/4, taban 3/4; tek koşu, tek iş farkı) görülüyor.
 5. **Düşük bit kuantizasyon bedeli:** Flash-Next Q2_0, IQ3_XXS'in ~1,9 katı hızlı (153,9 tok/s) ama S2'de 0/3 ve zor
    setin düşünmesiz modunda 14/48 (IQ3_XXS 24–26/48).
 6. **Uzun bağlam:** Inkling-2-Mini 302K token'lık S3 isteminde boş cevap döndü; diğer bütün modeller iğneyi buldu.

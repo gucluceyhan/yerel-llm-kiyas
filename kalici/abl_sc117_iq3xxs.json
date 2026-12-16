@@ -1,23 +1,40 @@
 {
  "etiket": "abl_sc117_iq3xxs",
- "guncellendi": "2026-12-16 01:28:32",
+ "guncellendi": "2026-12-16 07:23:55",
  "alanlar": {
   "guc": [
    {
     "kaynak": "zor test, 4 paralel",
-    "ort_w": 20.2,
-    "tok_kj": 1579.2,
-    "sure_dk": 13.6,
-    "ornek": 163,
-    "token": 25990,
-    "istek": 14,
+    "ort_w": 16.0,
+    "tok_kj": 4143.1,
+    "sure_dk": 292.1,
+    "ornek": 3488,
+    "token": 1161202,
+    "istek": 96,
+    "kapsama": 1.0,
+    "kismi": false,
+    "oran": 1.0,
+    "pencere_kaynak": "faz logu",
+    "pencere": [
+     "16.12 01:23:21",
+     "06:15:27"
+    ]
+   },
+   {
+    "kaynak": "görsel test",
+    "ort_w": 16.1,
+    "tok_kj": 4989.4,
+    "sure_dk": 68.0,
+    "ornek": 813,
+    "token": 327552,
+    "istek": 36,
     "kapsama": 1,
     "kismi": false,
     "oran": 1.0,
-    "pencere_kaynak": "serve logu",
+    "pencere_kaynak": "faz logu",
     "pencere": [
-     "16.12 01:14:48",
-     "01:28:23"
+     "16.12 06:15:27",
+     "07:23:27"
     ]
    }
   ]
