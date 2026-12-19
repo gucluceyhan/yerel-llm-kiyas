@@ -9,7 +9,7 @@ EV = str(Path.home())
 # S2 'beklenen' sabit adlari ozel korpustan gelir -> sabit sirayla anonim ad
 S2_ADLAR = json.loads(os.environ.get("YAYIN_S2_ADLAR", "{}"))
 YASAK = re.compile(os.environ.get("YAYIN_YASAK_DESEN",
-    r"(?i)zeus|(?<!guclu)ceyhan|kepmark|osos|teda[sş]|sofar|/Users/|/private/|gmail|89\.144|95\.217|ghp_|github_pat_|"
+    r"(?i)zeus|claude|anthropic|(?<!guclu)ceyhan|kepmark|osos|teda[sş]|sofar|/Users/|/private/|gmail|89\.144|95\.217|ghp_|github_pat_|"
     r"FLEET_LIST|RUN_HISTORY|AUDIT_EXPORT|USERS_LIST|GATEWAY_LIST|\bg(1490|2671|2961|3027|3055|3087|3088|3092|3099|3111)"))
 
 def yollari_temizle(metin: str) -> str:

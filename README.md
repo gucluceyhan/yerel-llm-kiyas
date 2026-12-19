@@ -8,6 +8,10 @@ yalnız hız ya da tek dosyalık bulmaca değil; uzun bağlam, Türkçe, görsel
 ret (sansür) davranışı da ölçülür. Tüm sayılar bu depodaki `ozet.json` / `kalici/*.json` dosyalarından okunmuştur;
 bir değer ölçülmediyse tabloda **—** yazar.
 
+> **Yeni (19 Ara 2026) — koşum (harness) kıyası:** aynı model ve aynı motorla altı kodlama aracı (omp, Qwen Code,
+> Hermes, Codex, Pi, OpenCode), 16 iş × 2 tur. Koşum tek başına sonucu 23/30'dan 29/30'a taşıdı; omp 440/440 gizli
+> testle önde. Ayrıntılı rapor: [`harness/RAPOR.md`](harness/RAPOR.md).
+
 > **English summary** is at the end of this file.
 
 ---

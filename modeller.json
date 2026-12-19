@@ -344,6 +344,24 @@
    ],
    "kaynak": "otomatik",
    "eklendi": "2026-12-16 00:44:50"
+  },
+  {
+   "etiket": "glimmer15_q4k",
+   "ad": "Muse-Glimmer-1.5-30B Q4_K",
+   "kimlik": "meta-models/Muse-Glimmer-1.5-30B-GGUF:Q4_K",
+   "aile": null,
+   "motor": "1.8.2",
+   "zor_serve_log": null,
+   "bench": null,
+   "prefill_log": null,
+   "hat": null,
+   "karne": true,
+   "zor_efor": [
+    "none",
+    "high"
+   ],
+   "kaynak": "otomatik",
+   "eklendi": "2026-12-19 04:05:48"
   }
  ]
 }

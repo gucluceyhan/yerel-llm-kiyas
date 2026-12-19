@@ -1,6 +1,6 @@
 {
  "etiket": "abl_sc117_iq3xxs",
- "guncellendi": "2026-12-16 07:23:55",
+ "guncellendi": "2026-12-17 00:38:36",
  "alanlar": {
   "guc": [
    {
@@ -37,6 +37,33 @@
      "07:23:27"
     ]
    }
-  ]
+  ],
+  "param": {
+   "toplam_b": 125.7,
+   "ple_b": 51.2,
+   "aktif_b": 6.7,
+   "uzman": "10/512",
+   "dogal_baglam": 262144,
+   "kaynak": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF:IQ3_XXS",
+   "devralindi": false
+  },
+  "disk_gb": 76.1,
+  "log": {
+   "sunulan": "256K",
+   "dogal": 262144,
+   "uzman_mib": 40693,
+   "uzman_kip": "SSD'den akış · RAM'deki yuva oranı %95",
+   "ple_ssd_mib": 27465
+  },
+  "uretim": {
+   "tek": 89.2,
+   "dort": 92.1,
+   "kaynak": "sonuc/abl_sc117_iq3xxs/ozet.json"
+  },
+  "prefill": {
+   "tok_s": 999,
+   "token": 91968,
+   "kaynak": "zincir_abl_sc117_iq3xxs_serve.log"
+  }
  }
 }
