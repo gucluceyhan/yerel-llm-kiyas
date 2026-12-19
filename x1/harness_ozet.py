@@ -17,6 +17,24 @@ def evet(v):
     return v in (True, "True")
 
 
+def neden(d, r):
+    """Kalma/aşım nedeni (yalnız sınıf adı; hata metni yayınlanmaz)."""
+    if r["zaman_asimi"]:
+        return "sure_asimi"
+    if r["basari"]:
+        return None
+    if r["tip"] == "yeni":
+        return "bos_birakti" if not d.get("gecen") else "gizli_test_eksik"
+    k = d.get("kontroller") if isinstance(d.get("kontroller"), dict) else {}
+    if any(not v for a, v in k.items() if a.startswith("ruff")):
+        return "lint"
+    if any(not v for a, v in k.items() if a.startswith("pytest")):
+        return "test_kirmizi"
+    if d.get("kapsam_disi"):
+        return "kapsam_disi"
+    return "diger"
+
+
 son = {}
 for satir in GIRDI.read_text().splitlines():
     d = json.loads(satir)
@@ -35,6 +53,7 @@ for (tur, gorev, h), d in sorted(son.items()):
          "cikis_tok": v.get("cikis"), "dusunme_tok": v.get("dusunme"), "sayilmaz": gorev in KUSURLU}
     if r["tip"] == "yeni":
         r.update(gecen=d.get("gecen"), toplam=d.get("toplam"))
+    r["neden"] = neden(d, r)
     kosular.append(r)
 
 CIKTI.parent.mkdir(exist_ok=True)

@@ -2,6 +2,8 @@
 
 *17–19 Aralık 2026 · ham veri: [`ozet.json`](ozet.json) · grafikler: [`../gorseller/x7/`](../gorseller/x7/) · üretici betikler: [`../x1/harness_ozet.py`](../x1/harness_ozet.py), [`../x1/grafikler7.py`](../x1/grafikler7.py)*
 
+![Kapak](../gorseller/x7/0_kapak.png)
+
 ## Soru
 
 Yerel bir modelle kod yazdırırken sonucu yalnız model mi belirliyor? Yoksa modeli işe bağlayan **koşum**
@@ -67,6 +69,16 @@ Toplam 220 gizli test var; 2 turda 440 test.
 
 *Taban `hat` yalnız üretim işlerini yapan, araçsız tek atışlık bir betiktir; sıfırdan işlere uygun değildir.*
 
+![Gizli test haritası](../gorseller/x7/3_gizli_test_haritasi.png)
+
+![Süre profili](../gorseller/x7/6_sure_profili.png)
+
+![Kalma nedenleri](../gorseller/x7/4_kalma_nedenleri.png)
+
+![Token ekonomisi](../gorseller/x7/5_token_ekonomisi.png)
+
+![Tutarlılık](../gorseller/x7/7_tutarlilik.png)
+
 **Ne gördük:**
 
 1. **Aynı beyin, 23 ile 29 arası.** Model, motor ve işler birebir aynıyken başarılı iş sayısı 23/30 ile
@@ -90,6 +102,11 @@ Toplam 220 gizli test var; 2 turda 440 test.
    - **web1 (37 test).** En zor iş buydu. Pi, Qwen Code ve Codex birer kez 25–27/37'de kaldı; Codex ve
      OpenCode da 36/37'de takıldı. Hangi testlerin kaldığı kayıtlarda tutulmadığı için bu kalmaların ortak bir
      nedeni olup olmadığını söyleyemiyoruz. Yalnız omp ve Hermes iki turda da 37/37 aldı.
+
+5. **Tutarlılık.** İki turda da geçilen iş sayısı (15 üzerinden): omp 14, Qwen Code 13, Hermes 13, Codex 12,
+   Pi 10, OpenCode 9. Tek turluk bir kıyas yanıltıcı olabilir; Hermes backend1'de 0/53'ten 53/53'e çıktı.
+6. **Token ekonomisi.** Koşu başına en az istek ve token Pi'de (29 istek, 1,22 M giriş), en çok omp'de
+   (41 istek, 1,69 M giriş). Yerelde token ücreti yok, bedeli süre; omp yine de toplam sürede ortada.
 
 ## Eksen 2 — Aynı aile, aynı motor: Pi ve omp
 
