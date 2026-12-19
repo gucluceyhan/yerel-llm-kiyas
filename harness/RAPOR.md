@@ -176,7 +176,11 @@ fonksiyona dokunan ya da kapsamı aşan çıkmadı.
      aşımı" sayıldı.
 4. **omp'nin ilk çalışma ağ trafiği.** omp, `--offline` bayrağıyla bile ilk açılışta 37 sağlayıcının
    herkese açık model kataloğunu indiriyor.
-   - Önbellek bir kez doldurulduktan sonra dış bağlantı sayısı 0'a indi (ölçüldü).
+   - Önbellek tazeyken dış bağlantı sayısı 0'a indi (ölçüldü). **Düzeltme (19 Ara, sonradan ölçüldü):** bu
+     kalıcı değil. Önbellek eskiyince omp `--offline`'a rağmen açılışta katalogları yeniden çekmeye çalışıyor
+     (süreç başına 37–43 bağlantı denemesi), ayrıca 6 saatte bir bir npm paket sürümünü denetliyor. Bu istekler
+     herkese açık katalog/sürüm bilgisi içindir; kod ya da istem göndermez. Sonraki koşularda tüm dış HTTP(S)
+     istekleri yerel, reddeden bir vekile yönlendirilerek kesiliyor.
    - Her koşunun başında 6 küçük yoklama isteği gönderiyor; bu istekler token sayımına dahil.
 5. **Ölçüm vekili.** Koşumlar ile motor arasına küçük bir vekil koyduk. Vekil:
    - düşünme seviyesini zorluyor
